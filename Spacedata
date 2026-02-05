@@ -1,0 +1,37 @@
+{
+  "live": {
+    "name": "Gaganyaan Test Flight",
+    "date": "2026-08-10T10:30:00",
+    "image": "https://images-assets.nasa.gov/image/iss063e053998/iss063e053998~orig.jpg",
+    "stream": "https://www.youtube.com",
+    "details": "India's first human spaceflight mission test."
+  },
+
+  "past": [
+    {
+      "name": "Chandrayaan-3",
+      "details": "Successful soft landing on Moon south pole."
+    }
+  ],
+
+  "next": [
+    {
+      "name": "Aditya-L1",
+      "details": "Solar observatory mission to study the Sun."
+    }
+  ],
+
+  "future": [
+    {
+      "name": "Mars Orbiter-2",
+      "details": "India's second mission to Mars."
+    }
+  ],
+
+  "golden": [
+    {
+      "title": "Apollo 11 Moon Landing",
+      "video": "https://www.youtube.com/embed/cwZb2mqId0A"
+    }
+  ]
+}
